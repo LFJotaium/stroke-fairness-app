@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.~lock*
+הנחיות-3.pdf
+.DS_Store
